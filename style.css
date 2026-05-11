@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+ /* Definindo variáveis CSS personalizadas*/
+:root {
+  --claro: (#e2e8f0);
+  --vidro: rgba(255, 255, 255, 0.1);
+}
+
+/* Estilizando o corpo da página, definindo uma cor de fundo */
+body {
+  background-color: black;
+  color: rgb(244, 241, 241);
+}
+/* Estilizando a barra de navegação */
+
+.navegacao {
+  position: fixed;
+  top: 0;
+  background-color: azure;
+  width: 100%;
+  z-index: 100;
+  padding: 1.5rem;
+}
+/* Estilizando os links na barra de navegação */
+.menu {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 3rem;
+}
+
+.menu-link {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  position: relative;
+  padding:
+    0,
+    5rem 0;
+}
+/* Estilizando a parte  principal do site*/
+.cabecalho {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.foto-perfil {
+  width: 300px;
+  height: 300px;
+  box-shadow: 0 0 20px;
+  border-radius: 150px;
+  border: 4px;
+}
+
+h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin: 20px;
+}
+
+.sobre-titulo {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.sobre-caixa {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  border-radius: 16px;
+  border: 2px solid var(--vidro);
+  backdrop-filter: blur(10px);
+  background: rgb(87, 91, 91);
+}
+
+.sobre-paragrafo {
+  text-align: center;
+  font-size: 1.2rem;
+}
+/* Estilizando  a secao do portifolio (conteudo ficticio, criado para a elaboraçao da atividade) */
+.portifolio {
+  padding: 6rem 2rem;
+}
+
+.portifolio-titulo {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.portifolio-caixa {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.portifolio-cards {
+  background: rgb(87, 91, 91);
+  border-radius: 16px;
+  backdrop-filter: blur(5px);
+  border: 2px solid azure;
+  overflow: hidden;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+
+.portifolio-cards:hover {
+  box-shadow: 0 10px 20px;
+  transform: translateY(-50px) scale(1.03);
+}
+.info-portifolio {
+  color: rgb(236, 227, 227);
+  text-align: center;
+}
+
+.portifolio-imagem {
+  height: 200px;
+  width: 100%;
+}
+/* Estilizando  a secao de formaçao */
+.formacao {
+  padding: 6rem 2rem;
+}
+.formacao-titulo {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 50px;
+}
+.formacao-paragrafo {
+  text-align: center;
+}
+/* Estilizando  a scao de contato*/
+.contato {
+  padding: 6rem 2rem;
+}
+
+.contato-titulo {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.formulario-contato {
+  max-width: 600px;
+  margin: 0 auto;
+  background: rgb(87, 91, 91);
+  backdrop-filter: blur(5px);
+  padding: 2rem;
+  border: 2px solid;
+  border-radius: 16px;
+  border: 3px solid;
+  outline: none;
+}
+/* Estilizando os campos de texto*/
+.campo-form {
+  width: 100%;
+  padding: 0.5rem;
+  background: rgb(212, 223, 225);
+  border-radius: 10px;
+  border: 1px solid;
+  outline: none;
+  border: 2px var();
+}
+
+.grupoo-form {
+  margin-bottom: 1.5rem;  
+  padding: 1rem;
+  width: 100%;
+}
+/* Estilizando o botao pra entrar em contato */
+.botao-form {
+  color: rgb(29, 31, 34);
+  background: linear-gradient(45deg);
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+  transition: all 0.5s ease;
+}
+
+.botao-form:hover {
+  transform: translateY(-4px);
+}
+
+         
